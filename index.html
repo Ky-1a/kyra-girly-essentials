@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kyra's Girly Essentials + Bouquet</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#fff;
+color:#333;
+}
+
+header{
+background:linear-gradient(90deg,#ff69b4,#1e90ff);
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:black;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff69b4;
+}
+
+.hero{
+padding:40px;
+text-align:center;
+background:#ffe6f0;
+}
+
+.container{
+padding:40px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card h3{
+color:#ff69b4;
+}
+
+.contact-form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.contact-form button{
+background:#ff69b4;
+color:white;
+border:none;
+padding:12px;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.contact-form button:hover{
+background:#1e90ff;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 0 10px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Kyra's Girly Essentials + Bouquet</h1>
+<p>Perfumes • Jewellery • Girly Essentials • Satin Ribbon Flower Bouquets</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Welcome to Kyra's Girly Essentials</h2>
+<p>Your one-stop shop for beautiful perfumes, jewellery, girly accessories and handmade satin ribbon bouquets.</p>
+</section>
+
+<section id="about" class="container">
+<h2>About Us</h2>
+<p>
+Kyra's Girly Essentials + Bouquet offers stylish and elegant products for women including perfumes, jewellery, and other girly essentials. 
+We also create beautiful handmade flower bouquets made from satin ribbons that are perfect for gifts, celebrations, and special occasions.
+</p>
+</section>
+
+<section id="services" class="container">
+<h2>Our Products</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Perfumes</h3>
+<p>Elegant and long-lasting fragrances for every occasion.</p>
+</div>
+
+<div class="card">
+<h3>Jewellery</h3>
+<p>Beautiful accessories to complete your style.</p>
+</div>
+
+<div class="card">
+<h3>Girly Essentials</h3>
+<p>Fashionable items every girl loves.</p>
+</div>
+
+<div class="card">
+<h3>Satin Ribbon Bouquets</h3>
+<p>Handmade flower bouquets perfect for gifts and celebrations.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="container">
+<h2>Contact Us</h2>
+
+<form class="contact-form" action="mailto:your@email.com" method="post" enctype="text/plain">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p><strong>Phone:</strong> 0742248859</p>
+
+</section>
+
+<footer>
+<p>© 2026 Kyra's Girly Essentials + Bouquet</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/254742248859" target="_blank">
+Chat on WhatsApp
+</a>
+
+</body>
+</html>
